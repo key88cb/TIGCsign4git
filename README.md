@@ -6,6 +6,10 @@ Edit the text under "Deveoper":
   (leave a blank line above please)
 
 Developer:
+
+  - willowo7
+  > 每天都有好天气
+  
   - key88cb
   > Maybe the next developer won`t use Japanese as his or her introduction? Never mind! 😜
 
